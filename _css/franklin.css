@@ -107,9 +107,17 @@ html {
     TITLES
 ================================================================== */
 
-.franklin-content h1 { font-size: 24px; }
-.franklin-content h2 { font-size: 22px; }
-.franklin-content h3 { font-size: 20px; }
+.franklin-content h1 {
+  font-size: 24px;
+}
+
+.franklin-content h2 {
+  font-size: 22px;
+}
+
+.franklin-content h3 {
+  font-size: 20px;
+}
 
 .franklin-content h1,
 h2,
@@ -134,18 +142,53 @@ h6 {
   margin-bottom: 1em;
 }
 
-.franklin-content h1 a { color: inherit; }
-.franklin-content h1 a:hover { text-decoration: none; }
-.franklin-content h2 a { color: inherit; }
-.franklin-content h2 a:hover { text-decoration: none; }
-.franklin-content h3 a { color: inherit; }
-.franklin-content h3 a:hover { text-decoration: none; }
-.franklin-content h4 a { color: inherit; }
-.franklin-content h4 a:hover { text-decoration: none; }
-.franklin-content h5 a { color: inherit; }
-.franklin-content h5 a:hover { text-decoration: none; }
-.franklin-content h6 a { color: inherit; }
-.franklin-content h6 a:hover { text-decoration: none; }
+.franklin-content h1 a {
+  color: inherit;
+}
+
+.franklin-content h1 a:hover {
+  text-decoration: none;
+}
+
+.franklin-content h2 a {
+  color: inherit;
+}
+
+.franklin-content h2 a:hover {
+  text-decoration: none;
+}
+
+.franklin-content h3 a {
+  color: inherit;
+}
+
+.franklin-content h3 a:hover {
+  text-decoration: none;
+}
+
+.franklin-content h4 a {
+  color: inherit;
+}
+
+.franklin-content h4 a:hover {
+  text-decoration: none;
+}
+
+.franklin-content h5 a {
+  color: inherit;
+}
+
+.franklin-content h5 a:hover {
+  text-decoration: none;
+}
+
+.franklin-content h6 a {
+  color: inherit;
+}
+
+.franklin-content h6 a:hover {
+  text-decoration: none;
+}
 
 .franklin-content table {
   margin-left: auto;
@@ -199,8 +242,13 @@ td {
     HYPERREFS AND FOOTNOTES
 ================================================================== */
 
-.franklin-content .eqref a { color: green; }
-.franklin-content .bibref a { color: green; }
+.franklin-content .eqref a {
+  color: green;
+}
+
+.franklin-content .bibref a {
+  color: green;
+}
 
 .franklin-content sup {
   font-size: 70%;
@@ -256,9 +304,13 @@ td {
     KATEX
 ================================================================== */
 
-body { counter-reset: eqnum; }
+body {
+  counter-reset: eqnum;
+}
 
-.katex { font-size: 1em !important; }
+.katex {
+  font-size: 1em !important;
+}
 
 .katex-display .katex {
   /* Overwrite KaTeX settings. */
@@ -308,10 +360,17 @@ code {
   border-radius: 10px;
 }
 
-.hljs-meta { font-weight: bold;}
+.hljs-meta {
+  font-weight: bold;
+}
 
-.hljs-meta.shell_ {color: crimson;}
-.hljs-meta.prompt_ {color: rgb(25, 179, 51);}
+.hljs-meta.shell_ {
+  color: crimson;
+}
+
+.hljs-meta.prompt_ {
+  color: rgb(25, 179, 51);
+}
 
 .code-output {
   background: var(--output-background);
@@ -333,4 +392,88 @@ code {
   margin-bottom: 5px;
   border-radius: 0 10px 10px 0;
   border-left: 5px solid #4c9cf1;
+}
+
+/* ==================================================================
+    THEOREM ENVIRONMENTS
+================================================================== */
+
+/* one shared counter per page, like amsthm with a shared theorem counter */
+.franklin-content {
+  counter-reset: thm;
+}
+
+.thm {
+  counter-increment: thm;
+  margin: 1.2em 0;
+  padding: 0.4em 1em;
+  border-left: 3px solid #4a6fa5;
+}
+
+.theorem,
+.lemma,
+.proposition,
+.corollary {
+  font-style: italic;
+}
+
+/* label is attached to the div itself, so it works with or without <p> */
+.thm::before {
+  font-style: normal;
+  font-weight: bold;
+}
+
+.theorem::before {
+  content: "Theorem " counter(thm) ". ";
+}
+
+.lemma::before {
+  content: "Lemma " counter(thm) ". ";
+}
+
+.proposition::before {
+  content: "Proposition " counter(thm) ". ";
+}
+
+.corollary::before {
+  content: "Corollary " counter(thm) ". ";
+}
+
+.definition::before {
+  content: "Definition " counter(thm) ". ";
+}
+
+.example::before {
+  content: "Example " counter(thm) ". ";
+}
+
+.remark::before {
+  content: "Remark " counter(thm) ". ";
+  font-weight: normal;
+  font-style: italic;
+}
+
+/* keep the label on the same line when Franklin wraps text in <p> */
+.thm>p:first-of-type,
+.proof>p:first-of-type {
+  display: inline;
+}
+
+/* ==================================================================
+    PROOF
+================================================================== */
+
+.proof {
+  margin: 0.5em 0 1.2em 0;
+}
+
+.proof::before {
+  content: "Proof. ";
+  font-style: italic;
+}
+
+.proof::after {
+  content: "∎";
+  display: block;
+  text-align: right;
 }

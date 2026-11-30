@@ -33,6 +33,25 @@
     });
 </script>
 
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const names = {
+            theorem: "Theorem", lemma: "Lemma", proposition: "Proposition",
+            corollary: "Corollary", definition: "Definition", remark: "Remark", example: "Example"
+        };
+        const refs = {};
+        document.querySelectorAll(".franklin-content .thm").forEach(function (env, i) {
+            const type = Object.keys(names).find(k => env.classList.contains(k));
+            const text = (names[type] || "Theorem") + " " + (i + 1);
+            env.querySelectorAll(".thmlabel").forEach(l => { refs[l.id] = text; });
+        });
+        document.querySelectorAll("a.thmref").forEach(function (a) {
+            const id = a.getAttribute("href").slice(1);
+            a.textContent = refs[id] || "??";
+        });
+    });
+</script>
+
 </body>
 
 </html>
