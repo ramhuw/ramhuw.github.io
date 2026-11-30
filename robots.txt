@@ -1,4 +1,4 @@
-Sitemap: https://ramhuw.github.io/sitemap.xml
+Sitemap: <https://ramhuw.github.io/>/sitemap.xml
 
 User-agent: *
 Disallow:
