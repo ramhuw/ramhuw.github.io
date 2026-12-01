@@ -74,16 +74,15 @@ nav ul li a:hover {
 }
 
 /* Vertical separator between title and nav */
-nav {
+header nav {
     border-left: 1px solid #ddd;
     padding-left: 2em;
 }
 
 @media (max-width: 768px) {
-    nav {
+    header nav {
         border-left: none;
         padding-left: 0;
-        margin-left: 0;
     }
 
     .blog-name a {
@@ -95,4 +94,29 @@ nav {
         left: auto;
         transform: translateX(-75%);
     }
+}
+/* Topic listing on section pages ({{topics}} in utils.jl) */
+.topic ol {
+    margin: 0.5em 0 0.4em;
+    padding-left: 1.6em;
+}
+
+.topic li {
+    margin: 0.15em 0;
+}
+
+.topic .more {
+    display: inline-block;
+    margin-left: 1.6em;
+    font-size: var(--small);
+    color: #777;
+}
+
+.topic .more:hover {
+    color: #004de6;
+}
+
+.topic-empty {
+    color: #999;
+    font-style: italic;
 }
