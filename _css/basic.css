@@ -37,7 +37,7 @@ header {
   white-space: nowrap;
 }
 
-nav {
+header nav {
   flex-shrink: 0;
   display: flex;
   align-items: center;
@@ -51,10 +51,6 @@ nav ul {
   gap: 2em;
   padding: 0;
   margin: 0;
-}
-
-nav li {
-  display: list-item;
 }
 
 #menu-icon {
@@ -89,7 +85,6 @@ nav li {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
     z-index: 100;
     min-width: 160px;
-    list-style: none;
   }
 }
 
@@ -114,13 +109,13 @@ tr:first-of-type>th {
   text-align: center;
 }
 
-tr,
 th,
 td {
+  font-size: var(--small);
   padding: 10px;
   border: 1px solid lightgray;
 }
 
-table tbody tr td {
-  border: 1px solid lightgray;
+td {
+  text-align: left;
 }

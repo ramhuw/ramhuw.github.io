@@ -1,8 +1,6 @@
 @def title = "Haskell"
-
-[↑ Computer Science Eassays](/cs/)
+@def order = ["01-introduction", "02-algebraic-data-types"]
 
 # Haskell
 
-1. [Introduction](/cs/haskell/01-introduction)
-2. [Algebraic Data Types](/cs/haskell/02-algebraic-data-types)
+{{chapters}}

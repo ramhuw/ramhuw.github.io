@@ -1,7 +1,5 @@
 @def title = "Introduction"
 
-[↑ Contents](/cs/haskell/)
-
 # [Haskell](/cs/haskell/)
 
 ## 1. Introduction

@@ -1,9 +1,6 @@
 @def title = "Smooth Representations"
-
-[↑ Math](/math/)
+@def order = ["locally_profiniteness", "hecke_algebras"]
 
 # Smooth Representations
 
-1. [Locally Profiniteness](/math/smooth_representations/locally_profiniteness)
-
-2. [Hecke Algebras](/math/smooth_representations/hecke_algebras)
+{{chapters}}

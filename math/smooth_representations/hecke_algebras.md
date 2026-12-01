@@ -2,10 +2,6 @@
 title = "Hecke Algebras"
 +++
 
-[↑ Smooth Representations](/math/smooth_representations/)
-
-[← Locally Profiniteness](/math/smooth_representations/locally_profiniteness)
-
 # Hecke Algebras
 
 \begin{definition}
@@ -16,7 +12,7 @@ title = "Hecke Algebras"
     we shall fix this notation for later use. There is no identity unless $G$ is compact.
 \end{definition}
 \begin{proof}
-    We show that this convolution is associative. Interchange of integrals needs some work and we omit the details for now
+    We show that this convolution is associative. Interchange of integrals is possible since every integral can be written as a finite sum.
     \begin{aligned*}
         (f_1 *f_2)* f_3(x) &= \int_G (f_1* f_2)(y) f_3(y^{-1} x) \dd y\\
         &= \int_G \left(\int_G f_1(z) f_2(z^{-1} y) \dd z\right) f_3(y^{-1} x) \dd y\\
@@ -46,7 +42,9 @@ title = "Hecke Algebras"
     \begin{aligned*}
         \pi(f_1) \pi(f_2) \cdot v &= \int_G f_1(x) \pi(x) \pi(f_2) \cdot v \dd x\\
         &= \int_G f_1(x) \pi(x) \int_G f_2(y) \pi(y) \cdot v \dd y \dd x\\
-        &=
+        &= \int_G \left(\int_G f_1(x) f_2(x^{-1}y) \dd x\right) \pi(x) \pi(x^{-1}y) \cdot v \dd y\\
+        &= \int_G (f_1* f_2)(y) \pi(y) \cdot v \dd y \\
+        &= \pi(f_1 *f_2) \cdot v
     \end{aligned*}
 \end{proof}
 

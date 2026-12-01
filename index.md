@@ -8,11 +8,13 @@
 
 + Study physics and compute with [Julia](https://julialang.org/).
 
-+ Study computer science with [Rust](https://rust-lang.org/), [Ocaml](https://ocaml.org/), [Haskell](https://www.haskell.org/) and [Kotlin](https://kotlinlang.org/).
++ Study computer science with [Rust](https://rust-lang.org/), [Ocaml](https://ocaml.org/), [Haskell](https://www.haskell.org/) and [Swift](https://www.swift.org/).
 
-+ Write notes in [Typst](https://typst.app/).
++ Read.
 
 + Collect examples, ideas and resources in [Obsidian](https://obsidian.md/).
+
++ Write notes in [Typst](https://typst.app/).
 
 + Write explanatory articles and update this [blog](https://ramhuw.github.io/). This blog is powered by the Julia package [`Franklin.jl`](https://franklinjl.org/).
 

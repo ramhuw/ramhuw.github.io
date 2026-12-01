@@ -1,8 +1,6 @@
 @def title = "Analytic Number Theory"
-
-[↑ Math](/math/)
+@def order = ["dirichlet_series"]
 
 ## Analytic Number Theory
 
-+ [Dirichlet Series](/math/analytic_number_theory/dirichlet_series)
-
+{{chapters}}

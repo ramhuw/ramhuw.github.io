@@ -3,8 +3,6 @@ title = "Locally Profiniteness"
 +++
 
 
-[↑ Smooth Representations](/math/smooth_representations/)
-
 # 1. Locally Profiniteness
 
 In this section we introduce locally profinite spaces,
@@ -94,13 +92,11 @@ and all of these are contained in $K_0 = \GL_n(\cO)$
 Let $F$ be a non-archimedean local field, then the Weil group $W_F$ is locally profinite, by definition, the open subgroups of $I_F$ form a basis of neighborhoods of the identity. Since $I_F$ is compact, we have a basis of compact open subgroups.
 \end{example}
 
-## Smooth and Admissible Representations
+## Smooth Representations
 
 \begin{definition}
     Let $G$ be a locally profinite group, an abstract complex representation $(\pi, V)$ is said to be **smooth** if the stablizer of each $v \in V$ is open. It is said to be **admissible** if for each compact open subgroup $K$, the space of fixed vectors $V^K$ is finite-dimensional.
 \end{definition}
-
-[→ Hecke Algebras](/math/smooth_representations/hecke_algebras)
 
 ## References
 

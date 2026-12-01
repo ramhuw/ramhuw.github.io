@@ -23,7 +23,7 @@ prepath = ""
 
 # Base files such as LICENSE.md and README.md are ignored by default
 
-ignore = ["node_modules/"]
+ignore = ["node_modules/", "dev.jl"]
 
 # RSS (the website_{title, descr, url} must be defined to get RSS)
 

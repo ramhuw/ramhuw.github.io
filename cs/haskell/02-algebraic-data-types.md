@@ -1,7 +1,5 @@
 @def title = "Algebraic Data Types"
 
-[↑ Contents](/cs/haskell/)
-
 # Algebraic Data Types
 
 Algebraic data type is the super power how functional programming languages define abstract mathematical structures. Since most of the definitions already exist in Haskell, you might want to give a new name when trying yourself, or the new definition will shadow the built-in one.
@@ -72,6 +70,3 @@ But wait! How can we defining the singleton `MyUnit` using another singleton? It
 **Construct $\{\varnothing\}$ from ZF axioms.** This is an interesting exercise!
 @@
 
----
-
-[↑ Contents](/cs/haskell/)

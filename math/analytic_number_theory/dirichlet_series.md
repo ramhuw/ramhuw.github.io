@@ -3,8 +3,6 @@ title = "Dirichlet Series"
 tags = ["number theory", "analytic number theory"]
 +++
 
-[↑ Analytic Number Theory](/math/analytic_number_theory/)
-
 # Dirichlet Series
 
 \toc
